@@ -1,14 +1,30 @@
-# Michael Bolanos
+# Secure Hybrid Infrastructure Lab
 
-Senior Infrastructure & Security Engineer focused on hybrid cloud, identity, and secure network architecture.
+## Overview
+Enterprise-style hybrid infrastructure design for SMB environments (20–200 users)
 
-## Focus Areas
-- Microsoft 365 / Entra ID
-- Network segmentation & security
-- SIEM / threat visibility
-- Systems integration
+## Architecture
+- VLAN segmentation (user, server, IoT, guest)
+- Firewall rules (east-west + north-south)
+- VPN remote access
+- Entra ID integration
 
-## Featured Projects
-- Secure Hybrid Infrastructure Lab
-- M365 / Entra Automation
-- Wazuh SIEM Lab
+## Stack
+- Ubiquiti / Cisco
+- Proxmox / VMware
+- Entra ID (Azure AD)
+- Wazuh SIEM
+
+## Network Design
+(put diagram here – even hand drawn is fine)
+
+## Security Controls
+- MFA enforced
+- Conditional Access policies
+- Device compliance
+- Log monitoring via SIEM
+
+## Outcome
+- Reduced attack surface
+- Centralized identity
+- Improved visibility
